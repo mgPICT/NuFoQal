@@ -1,24 +1,14 @@
 function [errorout] = supervised_filtering_results_mod(analysisFolder, resultsFolder,save_imgs, params, onlyOne, filename, loc, nucleitag, colorFgd, colorBgd, colorBut, colorCurie)
 %% supervised_filtering_results
-%  Read qFOCI2 .nucs files along with images for a supervised filtering of
+%  Read NuFoQal .nucs and .spots files along with images for a supervised filtering of
 %  the results
 % 
 %% Output
-%  Figures designed with Antoine Hocher on R displaying:
-%      > the histogram of the number of foci per cell
-%      > the pdfs of the percentage of intensity contained in the foci
-%      > the pdfs of the total intensity contained in the foci
-%      > the pdfs of the foci position in the cell (distance to border)
-%  for each cell line (WT and mutants)
-%
-%  Bonus figures:
-%      > Boxplots per yeastLines of intensities (absolutes and relatives)
-%      > Pdfs of relatives and absolutes intensities of spots
-%
-% Micka�l Garnier - UMR3664 - PICT@PASTEUR - 2018
+%  Updated .nucs and .spots files with toKeep flag
+% Micka�l Garnier - UMR3664 - PICT@PASTEUR - 2025
 
 % Initiliaze colors
-Ckeep = [.25 .5 .25];
+Ckeep = [0 .5 .5];
 Ckill = [.5 .25 .25];
 Ccurr = [1 1 0];
 CcurrSpots = [1 0 1];
